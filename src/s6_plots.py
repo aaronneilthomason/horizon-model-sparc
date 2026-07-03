@@ -90,7 +90,7 @@ def fig_btfr(btfr_df, output_dir):
              'log₁₀( G × M_bar )  [m³ s⁻²]',
              'log₁₀( V_flat⁴ )  [m⁴ s⁻⁴]')
     ax.legend(fontsize=7.5, facecolor=PANEL, edgecolor='#444',
-              labelcolor='#b0b0a8', loc='upper left')
+              labelcolor='#b0b0a8', loc='lower right')
 
     # ── B: v² vs f_h  (Light-units identity) ─────────────────────────────
     ax = axes[1]
