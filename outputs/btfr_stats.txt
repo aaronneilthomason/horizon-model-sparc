@@ -1,0 +1,24 @@
+BTFR / Light Units Identity -- Numerical Results
+=======================================================
+
+Sample: 129 galaxies (Vflat > 0)
+
+v^2 vs f_h:
+  slope     = 0.7051  (HM theory: 1.000 with k=1)
+  r         = 0.9233
+  scatter   = 0.1784 dex
+
+V_flat^4 vs G*M_bar:
+  slope     = 1.0570  (theory: 1.000)
+  r         = 0.9556
+  scatter   = 0.2738 dex
+
+HM V_flat prediction (k=sqrt(2), our model):
+  |res| mean = 23.11%
+  bias       = -0.55%
+
+Per-galaxy a0 = V_flat^4/(G*M_bar):
+  median = 1.780e-10 m/s^2
+  mean   = 2.099e-10 m/s^2
+  scatter(log) = 0.278 dex
+  literature a0 = 1.200e-10 m/s^2 (McGaugh+2016)
